@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Ignite
+namespace Ignite.Animation
 {
     public class TruckAnimator : StateMachineBehaviour
     {

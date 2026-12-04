@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
+using Ignite.Animation;
 
 namespace Ignite.UI
 {
@@ -15,6 +16,9 @@ namespace Ignite.UI
             Root.Q<Button>("play-button").clicked += () => {
                 Root.Q<VisualElement>("menu-holder").AddToClassList("fade-out");
                 Root.Q<VisualElement>("menu-holder").RegisterCallback<TransitionEndEvent>(OnFadeOutEnd);
+            }; 
+            Root.Q<Button>("credits-button").clicked += () => {
+                SceneManager.LoadScene(2);
             };
             Root.Q<Button>("quit-button").clicked += () => {
                 Application.Quit();

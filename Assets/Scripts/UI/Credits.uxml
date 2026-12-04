@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/UI/Style/Credits.uss?fileID=7433441132597879392&amp;guid=6287bf576fe6ecb4e9eda8ec97130e70&amp;type=3#Credits"/>
+    <Style src="project://database/Assets/Scripts/UI/Style/Ignite.uss?fileID=7433441132597879392&amp;guid=cb4c0e0f8b6e36c4786f42e956fdb7f3&amp;type=3#Ignite"/>
+    <ui:VisualElement name="credits-holder" class="holder">
+        <ui:VisualElement class="logo"/>
+        <ui:Label text="Get It Together" class="title"/>
+        <ui:VisualElement name="credits" class="credits-holder">
+            <ui:Label text="a game by:" class="credits-title"/>
+            <ui:Label text="Aria Huis&#10;Casper ten Broek&#10;Daan Duits&#10;Danko Olislagers&#10;Frances Rompelberg&#10;Jarnik Buchner" class="credits-names"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -5,6 +5,7 @@
         <ui:VisualElement class="logo"/>
         <ui:Label text="Get It Together" class="title"/>
         <ui:Button text="Play" name="play-button" class="button"/>
+        <ui:Button text="credits" name="credits-button" class="button"/>
         <ui:Button text="Quit" name="quit-button" class="button"/>
     </ui:VisualElement>
 </ui:UXML>

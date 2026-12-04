@@ -1,0 +1,51 @@
+:root {
+}
+
+.holder {
+    align-items: center;
+    margin-top: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+}
+
+.title {
+    margin-bottom: 170px;
+    font-size: 60px;
+    -unity-font-style: bold;
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgb(255, 255, 255);
+    color: rgb(51, 51, 51);
+    -unity-font-definition: url("project://database/Assets/Art/Font/MidnightSpree-Regular.ttf?fileID=12800000&guid=655f0f26f981e11458be2fe61262c730&type=3#MidnightSpree-Regular");
+}
+
+.logo {
+    background-image: url("project://database/Assets/Art/Textures/Transparent.png?fileID=2800000&guid=1ed71eed84c173a47a6dde8d42cbcc6e&type=3#Transparent");
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: -78px;
+}
+
+.credits-holder {
+    align-items: center;
+    margin-top: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    position: absolute;
+    top: 220px;
+}
+
+.credits-title {
+    -unity-text-align: upper-center;
+    color: rgb(55, 55, 55);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    font-size: 48px;
+}
+
+.credits-names {
+    font-size: 32px;
+}
