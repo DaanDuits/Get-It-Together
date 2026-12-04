@@ -15,7 +15,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &7987846436133278707
 Transform:
@@ -44,3 +44,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e46d7941c445f6a4b9a18d117046efc7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ignite.GameManager
+  limbCount: 4
+  winScreen: {fileID: 0}
+  pauseScreenUI: {fileID: 0}
+  headController: {fileID: 0}
+  possessionController: {fileID: 0}
+  winAnimation: {fileID: 0}
+  globalVolume: {fileID: 0}
+  vfxHolder: {fileID: 0}

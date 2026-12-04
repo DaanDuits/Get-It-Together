@@ -5,8 +5,26 @@
         <ui:VisualElement class="logo"/>
         <ui:Label text="Get It Together" class="title"/>
         <ui:VisualElement name="credits" class="credits-holder">
-            <ui:Label text="a game by:" class="credits-title"/>
+            <ui:Label text="a game by" class="credits-title"/>
             <ui:Label text="Aria Huis&#10;Casper ten Broek&#10;Daan Duits&#10;Danko Olislagers&#10;Frances Rompelberg&#10;Jarnik Buchner" class="credits-names"/>
+            <ui:Label text="art lead" class="credits-title"/>
+            <ui:Label text="Aria Huis" class="credits-names"/>
+            <ui:Label text="prop art" class="credits-title"/>
+            <ui:Label text="Jarnik Buchner" class="credits-names"/>
+            <ui:Label text="level art" class="credits-title"/>
+            <ui:Label text="Aria Huis" class="credits-names"/>
+            <ui:Label text="graffiti art" class="credits-title"/>
+            <ui:Label text="Danko Olislagers" class="credits-names"/>
+            <ui:Label text="level design" class="credits-title"/>
+            <ui:Label text="Casper ten Broek&#10;Danko Olislagers" class="credits-names"/>
+            <ui:Label text="gameplay design" class="credits-title"/>
+            <ui:Label text="Aria Huis&#10;Casper ten Broek&#10;Daan Duits&#10;Danko Olislagers" class="credits-names"/>
+            <ui:Label text="ui design" class="credits-title"/>
+            <ui:Label text="Aria Huis&#10;Daan Duits" class="credits-names"/>
+            <ui:Label text="gameplay developer" class="credits-title"/>
+            <ui:Label text="Daan Duits" class="credits-names"/>
         </ui:VisualElement>
     </ui:VisualElement>
+    <Ignite.UI.CustomElements.RadialProgress text="Exit" name="progress" class="hidden"/>
+    <ui:Button text="Return" name="return-button" class="button return-button hidden"/>
 </ui:UXML>

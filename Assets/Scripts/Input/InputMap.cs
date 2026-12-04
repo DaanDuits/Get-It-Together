@@ -140,7 +140,7 @@ namespace Ignite.Input
                     ""id"": ""45737a86-6615-439b-8926-f5e44f8cfdc2"",
                     ""expectedControlType"": """",
                     ""processors"": """",
-                    ""interactions"": """",
+                    ""interactions"": ""Hold(duration=1.5,pressPoint=0.5)"",
                     ""initialStateCheck"": false,
                     ""priority"": 0
                 }

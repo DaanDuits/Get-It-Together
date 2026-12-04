@@ -1,12 +1,25 @@
 :root {
 }
 
+.radial-progress {
+    --track-color: rgb(67, 67, 67);
+    --progress-color: rgb(255, 255, 255);
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 72px;
+}
+
 .holder {
     align-items: center;
     margin-top: auto;
     margin-right: auto;
     margin-bottom: auto;
     margin-left: auto;
+    transition-property: bottom;
+    transition-duration: 30s;
+    bottom: 0;
+    transition-timing-function: linear;
 }
 
 .title {
@@ -31,7 +44,7 @@
     align-items: center;
     margin-top: auto;
     margin-right: auto;
-    margin-bottom: auto;
+    margin-bottom: 120px;
     margin-left: auto;
     position: absolute;
     top: 220px;
@@ -48,4 +61,19 @@
 
 .credits-names {
     font-size: 32px;
+    margin-bottom: 120px;
+}
+
+.hidden {
+    display: none;
+}
+
+.full-credits {
+    bottom: 3200px;
+}
+
+.return-button {
+    align-self: center;
+    position: absolute;
+    top: 50%;
 }
