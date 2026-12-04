@@ -137,6 +137,7 @@ namespace Ignite.Movement.States.Controller
         }
         public void ExitLimb()
         {
+            CurrentState.ExitState();
         }
 
         public void Destroy()

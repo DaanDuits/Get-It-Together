@@ -59,6 +59,7 @@ namespace Ignite
             winAnimation.Play();
 
             headController.LockPan(true);
+            headController.Destroy();
             possessionController.Lock(true);
         }
 

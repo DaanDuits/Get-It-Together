@@ -133,6 +133,7 @@ namespace Ignite.Movement.States.Controller
         }
         public void ExitLimb()
         {
+            CurrentState.ExitState();
             _isActive = false;
         }
 
@@ -154,6 +155,7 @@ namespace Ignite.Movement.States.Controller
 
         public void Destroy()
         {
+            ExitLimb();
             Destroy(gameObject);
         }
 
