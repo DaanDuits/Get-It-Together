@@ -13,6 +13,8 @@
             <ui:Label text="Jarnik Buchner" class="credits-names"/>
             <ui:Label text="level art" class="credits-title"/>
             <ui:Label text="Aria Huis" class="credits-names"/>
+            <ui:Label text="character art" class="credits-title"/>
+            <ui:Label text="Aria Huis" class="credits-names"/>
             <ui:Label text="graffiti art" class="credits-title"/>
             <ui:Label text="Danko Olislagers" class="credits-names"/>
             <ui:Label text="level design" class="credits-title"/>
@@ -22,6 +24,8 @@
             <ui:Label text="ui design" class="credits-title"/>
             <ui:Label text="Aria Huis&#10;Daan Duits" class="credits-names"/>
             <ui:Label text="gameplay developer" class="credits-title"/>
+            <ui:Label text="Daan Duits" class="credits-names"/>
+            <ui:Label text="systems developer" class="credits-title"/>
             <ui:Label text="Daan Duits" class="credits-names"/>
         </ui:VisualElement>
     </ui:VisualElement>

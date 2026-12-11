@@ -20,6 +20,7 @@
     transition-duration: 30s;
     bottom: 0;
     transition-timing-function: linear;
+    position: relative;
 }
 
 .title {
@@ -42,10 +43,6 @@
 
 .credits-holder {
     align-items: center;
-    margin-top: auto;
-    margin-right: auto;
-    margin-bottom: 120px;
-    margin-left: auto;
     position: absolute;
     top: 220px;
 }
@@ -69,7 +66,7 @@
 }
 
 .full-credits {
-    bottom: 3200px;
+    bottom: 3700px;
 }
 
 .return-button {
