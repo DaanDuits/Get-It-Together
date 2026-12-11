@@ -15,6 +15,7 @@ namespace Ignite.UI
 
             Root.Q<Button>("play-button").clicked += () => {
                 Root.Q<VisualElement>("menu-holder").AddToClassList("fade-out");
+                Root.Q<VisualElement>("controls").AddToClassList("fade-out");
                 Root.Q<VisualElement>("menu-holder").RegisterCallback<TransitionEndEvent>(OnFadeOutEnd);
             }; 
             Root.Q<Button>("credits-button").clicked += () => {
@@ -27,10 +28,18 @@ namespace Ignite.UI
 
         private void OnFadeOutEnd(TransitionEndEvent evt)
         {
+            if (evt.target != evt.currentTarget)
+                return;
+
+            Root.Q<VisualElement>("menu-holder").AddToClassList("hidden");
+            Root.Q<VisualElement>("controls").AddToClassList("hidden");
             animator.Play("TruckAnimation", 0);
         }
         private void OnBlackOutEnd(TransitionEndEvent evt)
         {
+            if (evt.target != evt.currentTarget)
+                return;
+
             SceneManager.LoadScene(1);
         }
 

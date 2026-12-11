@@ -1,4 +1,6 @@
 :root {
+    transition-property: border-color;
+    transition-duration: 4s;
 }
 
 .holder {
@@ -7,6 +9,8 @@
     margin-right: auto;
     margin-bottom: auto;
     margin-left: auto;
+    transition-property: opacity;
+    transition-duration: 1s;
 }
 
 .title {
@@ -20,16 +24,17 @@
 }
 
 .fade-out {
-    transition-property: opacity;
-    transition-duration: 1s;
     opacity: 0;
+    display: flex;
 }
 
 .black-out {
-    transition-property: color;
-    transition-duration: 4s;
     color: rgb(255, 0, 0);
     background-color: rgb(0, 0, 0);
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
 }
 
 .logo {
@@ -48,4 +53,6 @@
     height: 392px;
     bottom: 0;
     left: 0;
+    transition-property: opacity;
+    transition-duration: 1s;
 }
